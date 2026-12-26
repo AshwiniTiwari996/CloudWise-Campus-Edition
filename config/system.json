@@ -1,0 +1,20 @@
+{
+  "targetUtilisation": 0.70,
+  "minimumInstances": 1,
+  "scaleUpDelayHours": 1,
+  "monthHours": 720,
+  "monthDays": 30,
+  "rateCard": {
+    "iaas": [
+      {"name":"IaaS VM Small","hourlyPrice":4,"capacityRps":100,"vCpu":2,"memoryGb":4},
+      {"name":"IaaS VM Medium","hourlyPrice":8,"capacityRps":200,"vCpu":4,"memoryGb":8},
+      {"name":"IaaS VM Large","hourlyPrice":16,"capacityRps":400,"vCpu":8,"memoryGb":16}
+    ],
+    "reservedDiscount":0.40,
+    "paas":{"name":"PaaS app instance","hourlyPrice":6,"capacityRps":150},
+    "saasPricePerUser":150,
+    "onPremise":{"serverOneTimeCost":240000,"amortisationMonths":36,"monthlyPowerUpkeep":3000,"capacityRps":400},
+    "storagePerGbMonth":2,
+    "dataOutPerGb":5
+  }
+}
