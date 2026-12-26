@@ -1,13 +1,17 @@
+
 # CloudWise — ABES Cloud Hackathon 2026 (Problem 2)
 
-## 1. Project overview
-**Project:** CloudWise — Service-model and cost advisor
-**Student name:** Replace with your full name
-**University roll number:** Replace with your roll number
-**Section:** CSE 1
-**Problem chosen:** 2 — CloudWise
-**Summary (15 words or fewer):** Recommends cloud models, compares simulated costs, and demonstrates elastic scaling for a workload.
+## Project Overview
 
+CloudWise is a cloud decision and cost estimation platform
+designed for campus workloads.
+
+It compares cloud service models, estimates simulated monthly
+costs, and demonstrates elasticity under changing workloads.
+
+**Problem:** 2 — CloudWise
+**Course:** Fundamental Cloud Computing (25VA302)
+**Section:** CSE 1
 ## 2. System parameters
 All required values are in `config/system.json`:
 
@@ -62,14 +66,16 @@ The estimate endpoint is stateless and runs as a serverless function, so indepen
 `DATABASE_URL`, `STUDENT_NAME`, `ROLL_NO`, `SECTION`, and optional `NEXT_PUBLIC_APP_URL`.
 
 ### Endpoints
-- `GET /api/health` — health JSON with roll number, problem number and deployment commit.
-- `GET /health` — alias route required by evaluators (see `app/health/route.ts`).
-- `POST /api/estimate` — JSON workload → recommendation, complete monthly cost breakdown and elasticity results.
-- `GET /api/scenarios` — list saved scenario metadata.
-- `POST /api/scenarios` — validate, estimate and save a scenario; returns its share URL.
-- `GET /api/scenarios/{id}` — retrieve a saved scenario.
-- `GET /scenario/{id}` — read-only shareable scenario page.
 
+- GET /api/health — Returns application status, problem number,
+  deployment commit and timestamp.
+- GET /health — Health check alias.
+- POST /api/estimate — Calculates cloud recommendations,
+  monthly costs and elasticity.
+- GET /api/scenarios — Lists saved scenarios.
+- POST /api/scenarios — Saves a new scenario.
+- GET /api/scenarios/{id} — Retrieves an individual scenario.
+- GET /scenario/{id} — Displays a read-only shared scenario.
 Example request:
 
 ```json
@@ -85,13 +91,26 @@ Example request:
 ```
 
 ## 7. Important links
-- Live demo: Replace after Vercel deployment.
-- Backend `/health`: Replace with `https://YOUR-APP.vercel.app/health`.
-- GitHub repository: Replace with your public repository URL.
-- Demo video (2–3 minutes): Replace with unlisted YouTube / view-enabled Drive link.
+## Important Links
 
+- Live Demo:
+  https://cloud-wise-campus-edition.vercel.app/
+
+- GitHub Repository:
+  https://github.com/AshwiniTiwari996/CloudWise-Campus-Edition
+
+- Production Health API:
+  https://cloud-wise-campus-edition.vercel.app/api/health
+
+- Demo Video: To be added.
 ## 8. Declaration
 This is my individual work, completed during the hackathon window, and I can explain every part. AI tools used: disclose the tools and what you used them for; do not claim no AI if you used it.
+## AI Assistance Disclosure
+
+ChatGPT was used for debugging guidance, troubleshooting,
+test planning, documentation refinement and deployment support.
+
+The student reviewed and tested the application.
 
 ---
 
